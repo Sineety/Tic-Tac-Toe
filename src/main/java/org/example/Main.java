@@ -40,10 +40,10 @@ public class Main {
     }
     public static void showResult()
     {
+        int mx = getMaxValue();
+        int mxLen = getMaxLenKeyOnValue(mx);
         for(Map.Entry<String,Integer> pare: wordsMap.entrySet())
         {
-            int mx = getMaxValue();
-            int mxLen = getMaxLenKeyOnValue(mx);
             if(pare.getValue()==mx && pare.getKey().length() == mxLen)
             {
                 System.out.println("Подходящие под условие слово: "+ pare.getKey());
@@ -53,7 +53,7 @@ public class Main {
 
     }
 
-    public static Integer getMaxValue()
+    public static int getMaxValue()
     {
         int mx = 0;
         for(Map.Entry<String,Integer> pare: wordsMap.entrySet())
@@ -63,7 +63,7 @@ public class Main {
         return mx;
     }
 
-    public static Integer getMaxLenKeyOnValue(int mx)
+    public static int getMaxLenKeyOnValue(int mx)
     {
         int mxLen=0;
         for(Map.Entry<String,Integer> pare: wordsMap.entrySet())
