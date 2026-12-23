@@ -1,6 +1,9 @@
 package org.example;
 import java.util.*;
-/*Слово, слово, слово, яблоко, яблоко, слово, класс, яблоко, яблоко*/
+/*
+*Пример ввода
+*Слово, слово, слово, яблоко, яблоко, слово, класс, яблоко, яблоко
+* */
 
 public class Main {
     private static final Map<String,Integer> wordsMap = new TreeMap<>();
