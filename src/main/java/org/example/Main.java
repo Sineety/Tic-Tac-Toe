@@ -40,11 +40,11 @@ public class Main {
     }
     public static void showResult()
     {
-        int mx = getMaxValue();
-        int mxLen = getMaxLenKeyOnValue(mx);
+        int maxValueOnMap = getMaxValue();
+        int maxLenMaxOnMap = getMaxLenKeyOnValue(maxValueOnMap);
         for(Map.Entry<String,Integer> pare: wordsMap.entrySet())
         {
-            if(pare.getValue()==mx && pare.getKey().length() == mxLen)
+            if(pare.getValue()==maxValueOnMap && pare.getKey().length() == maxLenMaxOnMap)
             {
                 System.out.println("Подходящие под условие слово: "+ pare.getKey());
                 return;
@@ -55,28 +55,28 @@ public class Main {
 
     public static int getMaxValue()
     {
-        int mx = 0;
+        int maxValueOnMap = 0;
         for(Map.Entry<String,Integer> pare: wordsMap.entrySet())
         {
-            if(pare.getValue()>mx) mx = pare.getValue();
+            if(pare.getValue()> maxValueOnMap)  maxValueOnMap = pare.getValue();
         }
-        return mx;
+        return  maxValueOnMap;
     }
 
-    public static int getMaxLenKeyOnValue(int mx)
+    public static int getMaxLenKeyOnValue(int  maxValueOnMap)
     {
-        int mxLen=0;
+        int maxLenMaxOnMap=0;
         for(Map.Entry<String,Integer> pare: wordsMap.entrySet())
         {
-            if(pare.getValue()==mx)
+            if(pare.getValue()== maxValueOnMap)
             {
-                if(pare.getKey().length() > mxLen)
+                if(pare.getKey().length() > maxLenMaxOnMap)
                 {
-                    mxLen = pare.getKey().length();
+                    maxLenMaxOnMap = pare.getKey().length();
                 }
             }
         }
-        return mxLen;
+        return maxLenMaxOnMap;
     }
     public static void showAll()
     {
