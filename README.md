@@ -1,4 +1,4 @@
-# Tic-Tac-Toi 
+# Tic-Tac-Toi (main)
 Учебный проект разработанный в рамках дисциплины "Программная инженерия".
 
 ![NoN](https://img.icons8.ru/?size=100&id=a0m4vPouHhVT&format=png&color=FFFFFF)
